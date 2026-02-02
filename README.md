@@ -7,7 +7,7 @@ A 3D game build by me in Unity engine integrated with ink for scripting that i b
 
 - A 3D One Room.
 - Ability to walk around with a point and click mechanism and able to tlk to NPCs.
-- Functionaing Camera that Follows Player.
+- Functioning Camera that Follows Player.
 ---
 
 ## Controls
@@ -22,11 +22,11 @@ A 3D game build by me in Unity engine integrated with ink for scripting that i b
 
 ### Setup
 
-- Copy the 3 files gives above and paste them into a new folder and open it by usuing add in unity hub.
+- Copy the 3 files gives above and paste them into a new folder and open it by using add in unity hub.
 
 ## Development Status
 Current stage: Beta
-The game is playable but may contain bugs and no story system is currently unavailable or unfinished.
+- The game is playable but may contain bugs and no story system is currently unavailable or unfinished.
 
 ## Planned improvements:
 
@@ -34,7 +34,7 @@ The game is playable but may contain bugs and no story system is currently unava
 - Make the Interacting System Work
 - Make the Loop
 - Add Animations and Add the Ending
-- 
+
 ## Bug Reports & Feedback
 If you encounter bugs or have suggestions:
 - Open an issue on GitHub
